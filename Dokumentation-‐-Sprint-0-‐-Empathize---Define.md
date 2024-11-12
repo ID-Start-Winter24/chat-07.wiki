@@ -12,4 +12,5 @@
 
 4. **Erste Schritte Branding Language**
    -----------------------------------------------------------------------
+Unser Team hat verschiedene Moodboards erstellt und schließlich in zwei Versionen gruppiert. Die Version "Neutral" repräsentiert den dunklen Modus, während "Bunt" den normalen Modus darstellt.
    [Moodboard](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=1624-10156&t=Y7irmGM6z5bslvwQ-1)
