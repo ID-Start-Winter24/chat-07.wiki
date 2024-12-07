@@ -1,9 +1,5 @@
-Chatbot Charakter:
+Im Sprint 1 haben wir den Umfang unseres Projekts bewusst kleiner definiert und unser Moodboard klarer gestaltet. Während Sprint 0 konnten wir uns noch nicht darauf einigen, welche Funktionen priorisiert werden sollten, und stellten fest, dass einige Bereiche komplexer und anspruchsvoller waren als ursprünglich angenommen.
 
-Verhalten:
+Aus diesem Grund konzentrieren wir uns nun verstärkt auf die textbasierte Ausrichtung unseres Chatbots, der Themen wie Nachhaltigkeit, Farbberatung und weitere relevante Inhalte abdeckt. Wir haben ein neues Storyboard erstellt und unsere Prompts so überarbeitet, dass sie gezielt Aspekte wie Nachhaltigkeit in der Mode berücksichtigen. Zudem bieten wir den Nutzer*innen die Möglichkeit, bei Bedarf neue Kleidungsstücke anzufragen und darauf basierend passende Empfehlungen zu erhalten.
 
-Tonalität:
-
-Storyboard:
-
-Review & Retro
+Ein weiterer Fortschritt in unserer Entwicklung ist die Integration eines positiven Feedback-Mechanismus. Unser Code erkennt negative Formulierungen und wandelt diese in konstruktive, positive Rückmeldungen um. So stellen wir sicher, dass die Interaktion mit dem Chatbot für die Nutzer*innen motivierend und unterstützend bleibt.
