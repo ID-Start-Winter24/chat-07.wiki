@@ -1,3 +1,5 @@
+# Informatik-Teil
+
 Im Sprint 1 haben wir den Umfang unseres Projekts bewusst kleiner definiert und unser Moodboard klarer gestaltet. Während Sprint 0 konnten wir uns noch nicht darauf einigen, welche Funktionen priorisiert werden sollten, und stellten fest, dass einige Bereiche komplexer und anspruchsvoller waren als ursprünglich angenommen.
 
 Aus diesem Grund konzentrieren wir uns nun verstärkt auf die textbasierte Ausrichtung unseres Chatbots, der Themen wie Nachhaltigkeit, Farbberatung und weitere relevante Inhalte abdeckt. Wir haben ein neues [Storyboard](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=2163-14080&t=50iBryrBZv2nMJgX-1) erstellt und unsere Prompts so überarbeitet, dass sie gezielt Aspekte wie Nachhaltigkeit in der Mode berücksichtigen. Zudem bieten wir den Nutzer*innen die Möglichkeit, bei Bedarf neue Kleidungsstücke anzufragen und darauf basierend passende Empfehlungen zu erhalten.
