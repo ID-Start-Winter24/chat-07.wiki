@@ -1,28 +1,49 @@
-# Einleitung
+# 0. Einleitung
 Im Rahmen unseres Projekts haben wir uns das Ziel gesetzt, einen innovativen Chatbot zu entwickeln, der Nutzer*innen in den Bereichen Mode und Nachhaltigkeit unterstützt. Unser Ansatz basiert auf einer iterativen Arbeitsweise in Sprints, bei der wir den Funktionsumfang schrittweise erweitern und priorisieren, um ein benutzerzentriertes und effektives Produkt zu schaffen.
 
 In Sprint 0 lag der Fokus auf der Konzeptentwicklung und Ideenfindung. Während dieser Phase stellten wir fest, dass einige Aspekte komplexer waren als zunächst angenommen. Deshalb haben wir im Sprint 1 den Projektumfang bewusst eingegrenzt und uns auf zentrale Elemente konzentriert, um eine stabile Grundlage für die weitere Entwicklung zu schaffen. Ein entscheidender Schritt war die Überarbeitung unseres [Storyboards](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=2163-14080&t=50iBryrBZv2nMJgX-1), um unsere Ideen klarer und strukturierter darzustellen.
 
 
-# Design
+# I. Design
 
 Sprint 1 beinhaltet eine brand-orientierte Ausarbeitung des Designs von StyleMate. 
 
-## Moodboard
+## 1. Moodboard
+
 Bezüglich des Designs wurde im Rahmen von Sprint 1 erneut eine Auseinandersetzung mit den einzelnen Moodboards der Teammitglieder vorgenommen. 
 
 
 Um die Branding Language gemeinsam zu definieren wurden die einzelnen visuellen Vorstellungen anhand der Moodboards zusammengefasst betrachtet, wobei letztendlich die Wahl zwischen einem bunten und neutralen Theme lag. Schnell wurden Nachteile bezüglich eines besonders farbigen Themes erfasst: Zumal es hier schwieriger ist alle Altersgruppen und Geschlechter in gleichem Umfang anzusprechen und die Gefahr besteht, dass die Kleidung visuell in den Hintergrund tritt, erfolgte die Wahl für ein neutrales Theme. 
 Insbesondere aus den Gründen, dass hier der Fokus auf der Kleidung liegen kann - unabhängig der Farbe oder des Materials - und der inklusive und unisex Stil die Brand Values von StyleMate unterstützt.
 
-##Theme
-Im Rahmen der Branding Language erforderte 
+## 2. Theme
+
+Basierend auf die bisherige Übereinstimmung wurden verschiedene Inspirationen gesammelt. Dies ermöglichte das Erweitern des eigenen kreativen Horizonts, wodurch folgende Erkenntnisse deutlich wurden: Wiederspiegeln sollte sich im Branding selbst de Arbeit mit gewissen Texturen oder Motiven, welche sich in der Mode-Welt finden. Das Design bewegte sich verstärkt in Richtung Chrom, Stoff und Lichter. Imitiert werden sollte die Atmosphäre von Umkleidekabinen. Umkleidekabinen können oft mit Stress oder Unzufriedenheit verbunden werden, jedoch bei richtigen Brands auch eine Vorfreude, Spaß an Mode und "Me-Time" verkörpern. 
 
 
+Letzteres soll hier das Ziel sein, denn dem User soll das Gefühl vermittelt werden sich in einer modernen, zeitlosem, sauberen Umkleidekabine zu befinden ohne jegliches Gefühl von Judgement oder überstimulierender Meinung anderer. 
 
 
+Das Design entwickelte sich damit von der Basis (mit Gradient-Effekt im türkis Ton angepasst zum ersten Entwurf des Chatbot-Avatars) weiter zu einem - weißen-kühlen im Lightmode und schwarz-kühlem im Darkmode - Glassmorphism Stil. Nach weiteren Überarbeitungen wurde der Glassmorphism-Stil behalten, jedoch mit silbernen Reflexionen im Hintergrund kombiniert. Die Avatare wurden ergänzt und die Farben der Sprechblasen an das Theme angepasst. 
+Die Primärfarbe ist derzeit #E8E9EA die Sekundärfarbe #000000. Bezüglich der Tertiärfarbe für Akzente wird ein Türkis-Ton in Erwägung gezogen. 
 
-# Informatik
+
+Für die Verwendung von Chrom-Elementen, schwarz und weiß waren damit folgende Aspekte ausschlaggebend: 
+Es wird eine hochwertige und luxuriöse Ästhetik durch metallische Reflexionen und zeitlose Wirkung erzeugt. Es besteht eine gewisse Vielseitigkeit und Universalität, da sie kombinierbar mit anderen Materialien und gender-neutral sind. 
+Assoziiert werden sie mit moderner Technologie und vermitteln dadurch ein Innovationsgefühl, so wie Dynamik und Aufmerksamkeit. Visuell stehen sie zudem für Robustheit und Langlebigkeit durch die Beständigkeit und damit für Qualität. Am bedeutsamsten war jedoch der Aspekt des Wiedererkennungswertes.
+
+## 3. LOGO
+
+## 4. TYPO
+
+Schon zu Beginn des Design-Prozess wurden moderne Sans-Serif-Schriften bevorzugt, denn es soll eine elegante, moderne Schrift ausgewählt werden, die ideal für eine klare und ansprechende Benutzeroberfläche ist. Die Schrift muss einfach lesbar sein und sich perfekt für Apps und Chats, damit für Branding und digitale Inhalte perfekt eignen. Aus den genannten Gründen belief sich die Entscheidung damit auf "Inter" (Medium; Black).
+
+## 5. StyleMate Aktuell
+
+Dies ist damit der aktuelle Stand von StyleMate im Rahmen des Designs bei Sprint 1: 
+
+
+# II. Informatik
 
 Im Sprint 1 lag der Schwerpunkt auf der technischen Umsetzung des textbasierten Fokus unseres Chatbots. Zunächst wurden neue Dokumente erstellt und in das System integriert, um die Prompts gezielt anzupassen. Diese enthalten umfangreiche Informationen zu Themen wie Körpertypen, Größenübersichten, aktuellen Modetrends für Männer und Frauen sowie Farbkombinationen. Damit ist der Chatbot in der Lage, individuell auf die Bedürfnisse der Nutzer*innen einzugehen. Hier sind [Beispiele](https://github.com/ID-Start-Winter24/chat-07/tree/main/assets/screenshots/chatbot-tests) unserer Chatbot-Tests einsehbar.
 
