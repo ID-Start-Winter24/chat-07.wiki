@@ -48,6 +48,19 @@ Assoziiert werden sie mit moderner Technologie und vermitteln dadurch ein Innova
 
 ## c) Logo
 
+Es folgt eine Darstellung einzelner Logo-Ideen pro Teammitglied:
+
+<img width="848" alt="Bildschirmfoto 2024-12-09 um 23 35 22" src="https://github.com/user-attachments/assets/5fb979c4-4b3b-4367-8648-35e441f276b9">
+
+<img width="851" alt="Bildschirmfoto 2024-12-09 um 23 35 25" src="https://github.com/user-attachments/assets/f50f7393-723d-44b3-8668-d74c30b66fa5">
+
+<img width="851" alt="Bildschirmfoto 2024-12-09 um 23 35 27" src="https://github.com/user-attachments/assets/c9cce7ad-8ac4-4c94-87f4-271c562ef0f7">
+
+<img width="857" alt="Bildschirmfoto 2024-12-09 um 23 35 28" src="https://github.com/user-attachments/assets/499f5884-807b-47a8-b6ba-fdc11440ff2e">
+
+<img width="855" alt="Bildschirmfoto 2024-12-09 um 23 35 30" src="https://github.com/user-attachments/assets/90d91967-213d-4b92-ae55-2abac83049b9">
+
+
 ## d) Typo
 
 <img width="888" alt="Bildschirmfoto 2024-12-09 um 22 40 36" src="https://github.com/user-attachments/assets/f6d397fd-82a7-45ef-8911-76700a3c41eb">
