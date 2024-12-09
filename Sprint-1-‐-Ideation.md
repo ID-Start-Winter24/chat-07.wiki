@@ -12,13 +12,19 @@ Sprint 1 beinhaltet eine brand-orientierte Ausarbeitung des Designs von StyleMat
 
 ## a) Moodboard
 
+<img width="979" alt="Bildschirmfoto 2024-12-09 um 22 27 25" src="https://github.com/user-attachments/assets/b28807da-20d2-43f0-8be1-e91436265f9a">
+
 Bezüglich des Designs wurde im Rahmen von Sprint 1 erneut eine Auseinandersetzung mit den einzelnen Moodboards der Teammitglieder vorgenommen. 
 
+
+<img width="976" alt="Bildschirmfoto 2024-12-09 um 22 27 27" src="https://github.com/user-attachments/assets/0aa758a5-6c02-4142-a40a-83002b547c87">
 
 Um die Branding Language gemeinsam zu definieren wurden die einzelnen visuellen Vorstellungen anhand der Moodboards zusammengefasst betrachtet, wobei letztendlich die Wahl zwischen einem bunten und neutralen Theme lag. Schnell wurden Nachteile bezüglich eines besonders farbigen Themes erfasst: Zumal es hier schwieriger ist alle Altersgruppen und Geschlechter in gleichem Umfang anzusprechen und die Gefahr besteht, dass die Kleidung visuell in den Hintergrund tritt, erfolgte die Wahl für ein neutrales Theme. 
 Insbesondere aus den Gründen, dass hier der Fokus auf der Kleidung liegen kann - unabhängig der Farbe oder des Materials - und der inklusive und unisex Stil die Brand Values von StyleMate unterstützt.
 
 ## b) Theme
+
+<img width="974" alt="Bildschirmfoto 2024-12-09 um 22 27 30" src="https://github.com/user-attachments/assets/c08f85c8-2422-426c-b974-ecd9139479f8">
 
 Basierend auf die bisherige Übereinstimmung wurden verschiedene Inspirationen gesammelt. Dies ermöglichte das Erweitern des eigenen kreativen Horizonts, wodurch folgende Erkenntnisse deutlich wurden: Wiederspiegeln sollte sich im Branding selbst de Arbeit mit gewissen Texturen oder Motiven, welche sich in der Mode-Welt finden. Das Design bewegte sich verstärkt in Richtung Chrom, Stoff und Lichter. Imitiert werden sollte die Atmosphäre von Umkleidekabinen. Umkleidekabinen können oft mit Stress oder Unzufriedenheit verbunden werden, jedoch bei richtigen Brands auch eine Vorfreude, Spaß an Mode und "Me-Time" verkörpern. 
 
