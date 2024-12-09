@@ -6,7 +6,7 @@ In Sprint 0 lag der Fokus auf der Konzeptentwicklung und Ideenfindung. Während 
 
 # I. Design
 
-Sprint 1 beinhaltet eine brand-orientierte Ausarbeitung des Designs von StyleMate. 
+Sprint 1 beinhaltet eine brand-orientierte Ausarbeitung des Designs von StyleMate, wobei die Moodboards, das Theme, das Logo, die Typografie sowie das UX-Konzept zum Gegenstand wurden. 
 
 ## 1. Moodboard
 
