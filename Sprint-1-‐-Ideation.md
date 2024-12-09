@@ -6,9 +6,11 @@ In Sprint 0 lag der Fokus auf der Konzeptentwicklung und Ideenfindung. Während 
 
 # I. Design
 
+## 1. Branding Language
+
 Sprint 1 beinhaltet eine brand-orientierte Ausarbeitung des Designs von StyleMate, wobei die Moodboards, das Theme, das Logo, die Typografie sowie das UX-Konzept zum Gegenstand wurden. 
 
-## 1. Moodboard
+## a) Moodboard
 
 Bezüglich des Designs wurde im Rahmen von Sprint 1 erneut eine Auseinandersetzung mit den einzelnen Moodboards der Teammitglieder vorgenommen. 
 
@@ -16,7 +18,7 @@ Bezüglich des Designs wurde im Rahmen von Sprint 1 erneut eine Auseinandersetzu
 Um die Branding Language gemeinsam zu definieren wurden die einzelnen visuellen Vorstellungen anhand der Moodboards zusammengefasst betrachtet, wobei letztendlich die Wahl zwischen einem bunten und neutralen Theme lag. Schnell wurden Nachteile bezüglich eines besonders farbigen Themes erfasst: Zumal es hier schwieriger ist alle Altersgruppen und Geschlechter in gleichem Umfang anzusprechen und die Gefahr besteht, dass die Kleidung visuell in den Hintergrund tritt, erfolgte die Wahl für ein neutrales Theme. 
 Insbesondere aus den Gründen, dass hier der Fokus auf der Kleidung liegen kann - unabhängig der Farbe oder des Materials - und der inklusive und unisex Stil die Brand Values von StyleMate unterstützt.
 
-## 2. Theme
+## b) Theme
 
 Basierend auf die bisherige Übereinstimmung wurden verschiedene Inspirationen gesammelt. Dies ermöglichte das Erweitern des eigenen kreativen Horizonts, wodurch folgende Erkenntnisse deutlich wurden: Wiederspiegeln sollte sich im Branding selbst de Arbeit mit gewissen Texturen oder Motiven, welche sich in der Mode-Welt finden. Das Design bewegte sich verstärkt in Richtung Chrom, Stoff und Lichter. Imitiert werden sollte die Atmosphäre von Umkleidekabinen. Umkleidekabinen können oft mit Stress oder Unzufriedenheit verbunden werden, jedoch bei richtigen Brands auch eine Vorfreude, Spaß an Mode und "Me-Time" verkörpern. 
 
@@ -32,16 +34,17 @@ Für die Verwendung von Chrom-Elementen, schwarz und weiß waren damit folgende 
 Es wird eine hochwertige und luxuriöse Ästhetik durch metallische Reflexionen und zeitlose Wirkung erzeugt. Es besteht eine gewisse Vielseitigkeit und Universalität, da sie kombinierbar mit anderen Materialien und gender-neutral sind. 
 Assoziiert werden sie mit moderner Technologie und vermitteln dadurch ein Innovationsgefühl, so wie Dynamik und Aufmerksamkeit. Visuell stehen sie zudem für Robustheit und Langlebigkeit durch die Beständigkeit und damit für Qualität. Am bedeutsamsten war jedoch der Aspekt des Wiedererkennungswertes.
 
-## 3. Logo
+## c) Logo
 
-## 4. Typo
+## d) Typo
 
 Schon zu Beginn des Design-Prozess wurden moderne Sans-Serif-Schriften bevorzugt, denn es soll eine elegante, moderne Schrift ausgewählt werden, die ideal für eine klare und ansprechende Benutzeroberfläche ist. Die Schrift muss einfach lesbar sein und sich perfekt für Apps und Chats, damit für Branding und digitale Inhalte perfekt eignen. Aus den genannten Gründen belief sich die Entscheidung damit auf "Inter" (Medium; Black).
 
-## 5. StyleMate Aktuell
+## e) StyleMate Aktuell
 
 Dies ist damit der aktuelle Stand von StyleMate im Rahmen des Designs bei Sprint 1: 
 
+## 2. UX-Konzept
 
 # II. Informatik
 
