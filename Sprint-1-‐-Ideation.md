@@ -32,9 +32,9 @@ Für die Verwendung von Chrom-Elementen, schwarz und weiß waren damit folgende 
 Es wird eine hochwertige und luxuriöse Ästhetik durch metallische Reflexionen und zeitlose Wirkung erzeugt. Es besteht eine gewisse Vielseitigkeit und Universalität, da sie kombinierbar mit anderen Materialien und gender-neutral sind. 
 Assoziiert werden sie mit moderner Technologie und vermitteln dadurch ein Innovationsgefühl, so wie Dynamik und Aufmerksamkeit. Visuell stehen sie zudem für Robustheit und Langlebigkeit durch die Beständigkeit und damit für Qualität. Am bedeutsamsten war jedoch der Aspekt des Wiedererkennungswertes.
 
-## 3. LOGO
+## 3. Logo
 
-## 4. TYPO
+## 4. Typo
 
 Schon zu Beginn des Design-Prozess wurden moderne Sans-Serif-Schriften bevorzugt, denn es soll eine elegante, moderne Schrift ausgewählt werden, die ideal für eine klare und ansprechende Benutzeroberfläche ist. Die Schrift muss einfach lesbar sein und sich perfekt für Apps und Chats, damit für Branding und digitale Inhalte perfekt eignen. Aus den genannten Gründen belief sich die Entscheidung damit auf "Inter" (Medium; Black).
 
