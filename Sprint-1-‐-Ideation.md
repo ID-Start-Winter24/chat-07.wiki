@@ -3,7 +3,7 @@ Im Rahmen unseres Projekts haben wir uns das Ziel gesetzt, einen innovativen Cha
 
 In Sprint 0 lag der Fokus auf der Konzeptentwicklung und Ideenfindung. Während dieser Phase stellten wir fest, dass einige Aspekte komplexer sind, als zunächst angenommen. Daher haben wir im Sprint 1 den Projektumfang bewusst eingegrenzt und uns auf zentrale Elemente konzentriert, um eine stabile Grundlage für die weitere Entwicklung zu schaffen. Ein wichtiger Schritt war die Überarbeitung unseres [Storyboards](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=2163-14080&t=50iBryrBZv2nMJgX-1), um unsere Ideen klarer und strukturierter umzusetzen.
 
-# Technische Umsetzung
+# Informatik
 
 Im Sprint 1 lag der Schwerpunkt auf der technischen Implementierung der textbasierten Ausrichtung unseres Chatbots. Zu Beginn wurden neue Dokumente erstellt und in das System integriert, die eine gezielte Anpassung der Prompts ermöglichen. Diese enthalten umfassende Informationen zu Themen wie Body-Typen, Größenübersichten, aktuellen Modetrends für Männer und Frauen sowie Farbkombinationen. Dadurch ist der Chatbot in der Lage, individuell auf die Bedürfnisse der Nutzer*innen einzugehen.
 
