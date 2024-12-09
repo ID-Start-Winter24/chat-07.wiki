@@ -79,7 +79,7 @@ Dies ist damit der aktuelle Stand von StyleMate im Rahmen des Designs bei Sprint
 
 <img width="977" alt="Bildschirmfoto 2024-12-09 um 22 27 46" src="https://github.com/user-attachments/assets/e0cbe05a-3f03-4aeb-a23d-8ca0f122dccc">
 
-## b) Story über Bot
+## b) Story über den StyleMate 
 
 ## c) Erstellung passender Dialoge 
 
