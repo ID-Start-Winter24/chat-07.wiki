@@ -29,12 +29,18 @@ Insbesondere aus den Gründen, dass hier der Fokus auf der Kleidung liegen kann 
 Basierend auf die bisherige Übereinstimmung wurden verschiedene Inspirationen gesammelt. Dies ermöglichte das Erweitern des eigenen kreativen Horizonts, wodurch folgende Erkenntnisse deutlich wurden: Wiederspiegeln sollte sich im Branding selbst de Arbeit mit gewissen Texturen oder Motiven, welche sich in der Mode-Welt finden. Das Design bewegte sich verstärkt in Richtung Chrom, Stoff und Lichter. Imitiert werden sollte die Atmosphäre von Umkleidekabinen. Umkleidekabinen können oft mit Stress oder Unzufriedenheit verbunden werden, jedoch bei richtigen Brands auch eine Vorfreude, Spaß an Mode und "Me-Time" verkörpern. 
 
 
+<img width="977" alt="Bildschirmfoto 2024-12-09 um 22 27 31" src="https://github.com/user-attachments/assets/82d1c67d-4d5f-4606-bf71-0b4fea824e0d">
+
 Letzteres soll hier das Ziel sein, denn dem User soll das Gefühl vermittelt werden sich in einer modernen, zeitlosem, sauberen Umkleidekabine zu befinden ohne jegliches Gefühl von Judgement oder überstimulierender Meinung anderer. 
 
+
+<img width="974" alt="Bildschirmfoto 2024-12-09 um 22 27 33" src="https://github.com/user-attachments/assets/3094f82e-6d9a-4f6f-afd9-98dce9bd6438">
 
 Das Design entwickelte sich damit von der Basis (mit Gradient-Effekt im türkis Ton angepasst zum ersten Entwurf des Chatbot-Avatars) weiter zu einem - weißen-kühlen im Lightmode und schwarz-kühlem im Darkmode - Glassmorphism Stil. Nach weiteren Überarbeitungen wurde der Glassmorphism-Stil behalten, jedoch mit silbernen Reflexionen im Hintergrund kombiniert. Die Avatare wurden ergänzt und die Farben der Sprechblasen an das Theme angepasst. 
 Die Primärfarbe ist derzeit #E8E9EA die Sekundärfarbe #000000. Bezüglich der Tertiärfarbe für Akzente wird ein Türkis-Ton in Erwägung gezogen. 
 
+
+<img width="974" alt="Bildschirmfoto 2024-12-09 um 22 27 35" src="https://github.com/user-attachments/assets/13cafd0c-fada-429f-a61f-a1ad47241863">
 
 Für die Verwendung von Chrom-Elementen, schwarz und weiß waren damit folgende Aspekte ausschlaggebend: 
 Es wird eine hochwertige und luxuriöse Ästhetik durch metallische Reflexionen und zeitlose Wirkung erzeugt. Es besteht eine gewisse Vielseitigkeit und Universalität, da sie kombinierbar mit anderen Materialien und gender-neutral sind. 
@@ -44,13 +50,22 @@ Assoziiert werden sie mit moderner Technologie und vermitteln dadurch ein Innova
 
 ## d) Typo
 
+<img width="888" alt="Bildschirmfoto 2024-12-09 um 22 40 36" src="https://github.com/user-attachments/assets/f6d397fd-82a7-45ef-8911-76700a3c41eb">
+
 Schon zu Beginn des Design-Prozess wurden moderne Sans-Serif-Schriften bevorzugt, denn es soll eine elegante, moderne Schrift ausgewählt werden, die ideal für eine klare und ansprechende Benutzeroberfläche ist. Die Schrift muss einfach lesbar sein und sich perfekt für Apps und Chats, damit für Branding und digitale Inhalte perfekt eignen. Aus den genannten Gründen belief sich die Entscheidung damit auf "Inter" (Medium; Black).
 
 ## e) StyleMate Aktuell
 
+<img width="976" alt="Bildschirmfoto 2024-12-09 um 22 27 41" src="https://github.com/user-attachments/assets/3bf9deab-b494-46ce-83cd-7b2cf254de74">
+
 Dies ist damit der aktuelle Stand von StyleMate im Rahmen des Designs bei Sprint 1: 
 
 ## 2. UX-Konzept
+
+## a) Name, Tone of voice, Character
+
+<img width="977" alt="Bildschirmfoto 2024-12-09 um 22 27 46" src="https://github.com/user-attachments/assets/e0cbe05a-3f03-4aeb-a23d-8ca0f122dccc">
+
 
 # II. Informatik
 
