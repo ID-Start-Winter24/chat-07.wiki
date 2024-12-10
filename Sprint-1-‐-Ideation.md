@@ -91,7 +91,7 @@ Dies ist damit der aktuelle Stand von StyleMate im Rahmen des Designs bei Sprint
 
 # II. Informatik
 
-Von Beginn an war es unser Ziel, die Analyse von Fotos gemäß dieser [User Story](https://github.com/ID-Start-Winter24/chat-07/tree/upload-feature) zu integrieren. Im Sprint 1 lag der Schwerpunkt jedoch auf der technischen Umsetzung des textbasierten Fokus unseres Chatbots.
+Von Beginn an war es unser Ziel, die Analyse von Fotos gemäß dieser [User Story](https://github.com/ID-Start-Winter24/chat-07/issues/3) zu integrieren. Im Sprint 1 lag der Schwerpunkt jedoch auf der technischen Umsetzung des textbasierten Fokus unseres Chatbots.
 
 Zunächst wurden neue Dokumente erstellt und in das System integriert, um die Prompts gezielt anzupassen. Diese enthalten umfangreiche Informationen zu Themen wie Körpertypen, Größenübersichten, aktuellen Modetrends für Männer und Frauen sowie Farbkombinationen. Damit ist der Chatbot in der Lage, individuell auf die Bedürfnisse der Nutzer*innen einzugehen. Hier sind [Beispiele](https://github.com/ID-Start-Winter24/chat-07/tree/main/assets/screenshots/chatbot-tests) unserer Chatbot-Tests einsehbar.
 
