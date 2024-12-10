@@ -111,8 +111,11 @@ Trotz dieser Fortschritte gibt es noch Herausforderungen:
 ### 1. Fenstergröße
 Das Chatfenster wird aktuell nicht vollständig angezeigt, wenn Nutzer*innen den gesamten Bildschirm nutzen möchten. Dieses Problem schränkt die Benutzerfreundlichkeit ein und wird im nächsten Sprint priorisiert behandelt, um eine optimierte Darstellung und ein besseres Nutzungserlebnis zu gewährleisten.
 
-### 2. Time Processing
+### 2.Foto-Upload-Feature
+Obwohl der Chatbot über ein Foto-Upload-Feature verfügt, ist die Analysefähigkeit derzeit eingeschränkt. Der Chatbot kann Fotos teilweise analysieren, jedoch nicht auf spezifische Fragen eingehen, wie z. B. "Was siehst du im Foto?". Diese Funktionalität bleibt ein zentrales Entwicklungsziel und wird im nächsten Sprint weiter optimiert.
+
+### 3. Time Processing
 Ein weiteres Problem ist die Funktion des "Time Processing", die wir aus dem System entfernen möchten. Dies ist uns bislang jedoch nicht gelungen und bleibt ein Punkt, an dem wir im nächsten Sprint weiterarbeiten werden.
 
-### 3. Logo-Position
+### 4. Logo-Position
 Ein weiteres Problem betrifft das Logo im Chatbot: Bei einer Person in der Gruppe wird das Logo korrekt in der Mitte angezeigt, während es bei anderen Personen nicht zentriert ist. Dieses Problem variiert zwischen den Geräten und wird ebenfalls im nächsten Sprint adressiert, um ein konsistentes Design sicherzustellen.
