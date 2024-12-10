@@ -118,7 +118,7 @@ Trotz dieser Fortschritte gibt es noch Herausforderungen:
 ### 1. Fenstergröße
 Das Chatfenster wird aktuell nicht vollständig angezeigt, wenn Nutzer*innen den gesamten Bildschirm nutzen möchten. Dieses Problem schränkt die Benutzerfreundlichkeit ein und wird im nächsten Sprint priorisiert behandelt, um eine optimierte Darstellung und ein besseres Nutzungserlebnis zu gewährleisten.
 
-### 2.Foto-Upload-Feature
+### 2. Foto-Upload-Feature
 Obwohl der Chatbot über ein Foto-Upload-Feature verfügt, ist die Analysefähigkeit derzeit eingeschränkt. Der Chatbot kann Fotos teilweise analysieren, jedoch nicht auf spezifische Fragen eingehen, wie z. B. "Was siehst du im Foto?". Diese Funktionalität bleibt ein zentrales Entwicklungsziel und wird im nächsten Sprint weiter optimiert. Diese Funktionalität bleibt ein zentrales Entwicklungsziel und wird im nächsten Sprint weiter optimiert. Hier sind unsere aktuellen Code-Dateien für dieses Feature einsehbar: [GitHub Repository](https://github.com/ID-Start-Winter24/chat-07/tree/upload-feature).
 
 ### 3. Time Processing
