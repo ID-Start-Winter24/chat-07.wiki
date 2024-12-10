@@ -92,22 +92,22 @@ Zunächst wurden neue Dokumente erstellt und in das System integriert, um die Pr
 
 Allerdings ist unser Chatbot derzeit noch nicht in der Lage, Trends umfassend zu berücksichtigen. Dies bleibt ein zentraler Punkt, an dem wir im Sprint 2 weiterarbeiten werden.
 
-##Designverbesserungen
+## Designverbesserungen
 Auch das Design wurde überarbeitet, indem wir neue Hintergründe für den [Light Mode](https://github.com/ID-Start-Winter24/chat-07/blob/main/assets/screenshots/ui/light-mode_ui.png) und den [Dark Mode](https://github.com/ID-Start-Winter24/chat-07/blob/main/assets/screenshots/ui/dark_mode_ui.png) hinzugefügt haben. Zudem haben wir eine Schriftart ausgewählt, die zu unserer Markenidentität passt. Diese Anpassungen sorgen für eine harmonische und ansprechende Benutzeroberfläche, die das Nutzungserlebnis deutlich verbessert.
 
-##Technische Fortschritte
+## Technische Fortschritte
 Ein weiterer Meilenstein war die Integration eines Systems mithilfe von ChatGPT, das den Chatbot in die Lage versetzt, flexibel und zielführend auf verschiedene Nutzeranfragen zu reagieren. Besonderer Fokus lag auf Prompts zum Thema Nachhaltigkeit, ergänzt durch allgemeine Beratungsfunktionen. So können Nutzer*innen beispielsweise Unterstützung bei der Farbauswahl, der Kombination von Kleidungsstücken und weiteren Styling-Fragen erhalten.
 
 Zusätzlich wurde ein Mechanismus implementiert, der negative Formulierungen erkennt und in positive, konstruktive Rückmeldungen umwandelt. Dieser Ansatz steigert die Motivation der Nutzer*innen und macht die Interaktionen angenehmer und unterstützender. Dies verbessert sowohl die Nutzerfreundlichkeit als auch das Gesamterlebnis erheblich.
 
-##Herausforderungen
+## Herausforderungen
 Trotz dieser Fortschritte gibt es noch Herausforderungen:
 
-###1. Fenstergröße
+### 1. Fenstergröße
 Das Chatfenster wird aktuell nicht vollständig angezeigt, wenn Nutzer*innen den gesamten Bildschirm nutzen möchten. Dieses Problem schränkt die Benutzerfreundlichkeit ein und wird im nächsten Sprint priorisiert behandelt, um eine optimierte Darstellung und ein besseres Nutzungserlebnis zu gewährleisten.
 
-###2. Time Processing
+### 2. Time Processing
 Ein weiteres Problem ist die Funktion des "Time Processing", die wir aus dem System entfernen möchten. Dies ist uns bislang jedoch nicht gelungen und bleibt ein Punkt, an dem wir im nächsten Sprint weiterarbeiten werden.
 
-###3. Logo-Position
+### 3. Logo-Position
 Ein weiteres Problem betrifft das Logo im Chatbot: Bei einer Person in der Gruppe wird das Logo korrekt in der Mitte angezeigt, während es bei anderen Personen nicht zentriert ist. Dieses Problem variiert zwischen den Geräten und wird ebenfalls im nächsten Sprint adressiert, um ein konsistentes Design sicherzustellen.
