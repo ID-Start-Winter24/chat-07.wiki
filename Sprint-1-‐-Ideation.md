@@ -1,7 +1,7 @@
 # 0. Einleitung
 Im Rahmen unseres Projekts haben wir uns das Ziel gesetzt, einen innovativen Chatbot zu entwickeln, der Nutzer*innen in den Bereichen Mode und Nachhaltigkeit unterstützt. Unser Ansatz basiert auf einer iterativen Arbeitsweise in Sprints, bei der wir den Funktionsumfang schrittweise erweitern und priorisieren, um ein benutzerzentriertes und effektives Produkt zu schaffen.
 
-Sprint 1: Fokus auf zentrale Elemente und Grundlagen
+**Sprint 1: Fokus auf zentrale Elemente und Grundlagen**
 Im Sprint 1 lag der Schwerpunkt auf der technischen Umsetzung und der Schaffung einer stabilen Grundlage für die weitere Entwicklung. Dabei haben wir uns bewusst auf die wichtigsten Funktionalitäten konzentriert, um eine klare und effektive Basis zu schaffen.
 
 Ein entscheidender Schritt war die Überarbeitung unseres Storyboards, um unsere Ideen präziser und strukturierter darzustellen. Zudem hatten wir die Möglichkeit, unsere Vorstellungen während einer Exkursion zu BMW vorzustellen. Unsere Präsentation, erstellt in [Figma](https://www.figma.com/slides/Lrdo6N9nfWUUz14lUWyNY1/StyleMate?node-id=129-395&t=JeIYPpqNBJye9RVd-1), half uns dabei, unsere Vision klar zu vermitteln und weiter zu schärfen.
