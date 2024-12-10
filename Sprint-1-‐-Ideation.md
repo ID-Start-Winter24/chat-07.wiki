@@ -1,7 +1,12 @@
 # 0. Einleitung
 Im Rahmen unseres Projekts haben wir uns das Ziel gesetzt, einen innovativen Chatbot zu entwickeln, der Nutzer*innen in den Bereichen Mode und Nachhaltigkeit unterstützt. Unser Ansatz basiert auf einer iterativen Arbeitsweise in Sprints, bei der wir den Funktionsumfang schrittweise erweitern und priorisieren, um ein benutzerzentriertes und effektives Produkt zu schaffen.
 
-In Sprint 0 lag der Fokus auf der Konzeptentwicklung und Ideenfindung. Während dieser Phase stellten wir fest, dass einige Aspekte komplexer waren als zunächst angenommen. Deshalb haben wir im Sprint 1 den Projektumfang bewusst eingegrenzt und uns auf zentrale Elemente konzentriert, um eine stabile Grundlage für die weitere Entwicklung zu schaffen. Ein entscheidender Schritt war die Überarbeitung unseres [Storyboards](https://www.figma.com/board/bhxeOiXIKm9vWGcRaStgUC/125_Projektmodul_Start_WS2024%2F25---Board-2?node-id=2163-14080&t=50iBryrBZv2nMJgX-1), um unsere Ideen klarer und strukturierter darzustellen.
+Sprint 1: Fokus auf zentrale Elemente und Grundlagen
+Im Sprint 1 lag der Schwerpunkt auf der technischen Umsetzung und der Schaffung einer stabilen Grundlage für die weitere Entwicklung. Dabei haben wir uns bewusst auf die wichtigsten Funktionalitäten konzentriert, um eine klare und effektive Basis zu schaffen.
+
+Ein entscheidender Schritt war die Überarbeitung unseres Storyboards, um unsere Ideen präziser und strukturierter darzustellen. Zudem hatten wir die Möglichkeit, unsere Vorstellungen während einer Exkursion zu BMW vorzustellen. Unsere Präsentation, erstellt in [Figma](https://www.figma.com/slides/Lrdo6N9nfWUUz14lUWyNY1/StyleMate?node-id=129-395&t=JeIYPpqNBJye9RVd-1), half uns dabei, unsere Vision klar zu vermitteln und weiter zu schärfen.
+
+In diesem Sprint wurden die technischen und konzeptionellen Grundlagen gelegt, die für die nächsten Entwicklungsschritte notwendig sind. Der iterative Ansatz erlaubt es uns, auf diesem soliden Fundament aufzubauen und unser Produkt schrittweise zu verbessern.
 
 
 # I. Design
