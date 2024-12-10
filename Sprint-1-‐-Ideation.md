@@ -96,7 +96,9 @@ Und so lebte StyleMate weiter, immer bereit, den nächsten Modemutigen auf seine
 ## c) Erstellung passender Dialoge 
 ![Dialogtest1](https://github.com/user-attachments/assets/af585f9e-26b9-4e62-811e-83892170ac84)
 
+![Dialogtest2](https://github.com/user-attachments/assets/ebdf23e1-cab1-45cf-8a22-635a31e2e5fb)
 
+![Dialogtest3](https://github.com/user-attachments/assets/8c802b72-a00e-4450-ad36-29f7da373ffd)
 
 # II. Informatik
 
