@@ -68,7 +68,7 @@ Es folgt eine Darstellung einzelner Logo-Ideen pro Teammitglied:
 
 ## d) Typo
 
-<img width="888" alt="Bildschirmfoto 2024-12-09 um 22 40 36" src="https://github.com/user-attachments/assets/f6d397fd-82a7-45ef-8911-76700a3c41eb">
+<img width="795" alt="Bildschirmfoto 2024-12-10 um 14 21 01" src="https://github.com/user-attachments/assets/9e660949-921a-4aa7-be91-6cc4ad2b4d5b">
 
 Schon zu Beginn des Design-Prozess wurden moderne Sans-Serif-Schriften bevorzugt, denn es soll eine elegante, moderne Schrift ausgewählt werden, die ideal für eine klare und ansprechende Benutzeroberfläche ist. Die Schrift muss einfach lesbar sein und sich perfekt für Apps und Chats, damit für Branding und digitale Inhalte perfekt eignen. Aus den genannten Gründen belief sich die Entscheidung damit auf "Inter" (Medium; Black).
 
