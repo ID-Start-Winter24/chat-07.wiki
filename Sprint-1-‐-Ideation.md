@@ -90,7 +90,7 @@ Im Sprint 1 lag der Schwerpunkt auf der technischen Umsetzung des textbasierten 
 
 Allerdings ist unser Chatbot derzeit noch nicht in der Lage, Trends umfassend zu berücksichtigen. Dies ist ein zentraler Punkt, an dem wir im Sprint 2 weiterarbeiten werden.
 
-Auch das Design wurde überarbeitet, indem wir einen neuen Hintergrund für den [Light]-(https://github.com/ID-Start-Winter24/chat-07/blob/main/assets/screenshots/ui/light-mode_ui.png) und den [Dark]-Mode(https://github.com/ID-Start-Winter24/chat-07/blob/main/assets/screenshots/ui/dark_mode_ui.png) hinzugefügt sowie eine Schriftart ausgewählt haben, die zu unserer Markenidentität passt. Diese Anpassungen sorgen für eine harmonische und ansprechende Benutzeroberfläche, die das Nutzungserlebnis deutlich verbessert.
+Auch das Design wurde überarbeitet, indem wir einen neuen Hintergrund für den [Light](https://github.com/ID-Start-Winter24/chat-07/blob/main/assets/screenshots/ui/light-mode_ui.png)- und den [Dark](https://github.com/ID-Start-Winter24/chat-07/blob/main/assets/screenshots/ui/dark_mode_ui.png)-Mode hinzugefügt sowie eine Schriftart ausgewählt haben, die zu unserer Markenidentität passt. Diese Anpassungen sorgen für eine harmonische und ansprechende Benutzeroberfläche, die das Nutzungserlebnis deutlich verbessert.
 
 Ein weiterer Meilenstein war die Integration eines Systems mithilfe von ChatGPT, das den Chatbot in die Lage versetzt, flexibel und zielführend auf verschiedene Nutzeranfragen zu reagieren. Besonderer Fokus lag auf Prompts zum Thema Nachhaltigkeit, ergänzt durch allgemeine Beratungsfunktionen. So können Nutzer*innen beispielsweise Unterstützung bei der Farbauswahl, der Kombination von Kleidungsstücken und weiteren Styling-Fragen erhalten.
 
