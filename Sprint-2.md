@@ -1,4 +1,4 @@
-## 0. Einleitung 
+# 0. Einleitung 
 
 ![1](https://github.com/user-attachments/assets/0c3560e4-6160-4094-97a3-0c6c46448bf0)
 
@@ -6,7 +6,7 @@ Mit StyleMate verfolgen wir das Ziel, Nutzer:innen ein besonderes, inspirierende
 
 
 
-## I. Usability/Concept Testing
+# I. Usability/Concept Testing
 
 Im Rahmen des Concept Testings wurden verschiedene Szenarien erstellt, um die Funktionalitäten und die Nutzererfahrung des Chatbots „StyleMate“ zu evaluieren.
 
@@ -76,7 +76,7 @@ Die Qualität der Empfehlungen und die Zufriedenheit der Nutzer wurden als hoch 
 StyleMate orientiert sich in Design und Stil an den Interviews renommierter Modemagazine wie Elle.de oder Vogue.de. Das elegante Erscheinungsbild kombiniert eine weiße und graue Farbpalette, die Schriftart Didot und ein Kleiderbügel-Logo, um ein modernes und stilbewusstes Image zu vermitteln. Der Tone-of-Voice ist inspirierend, kreativ, warm, extravagant, genderneutral und liefert klare sowie hilfreiche Anleitungen – stets im Einklang mit der Ästhetik ikonischer Mode-Magazine. StyleMate schafft eine einzigartige Bühne, auf der sich der Nutzer wie eine gefeierte Persönlichkeit im Rampenlicht fühlen kann – jemand, dessen Stil und Ausstrahlung gewürdigt werden. Dieses Zusammenspiel aus inspirierendem Charakter, Nutzerzentrierung und vertrauten ästhetischen Vorbildern sorgt dafür, dass sich jeder User besonders und wertgeschätzt fühlt.
 
 
-## III. Digitale Heimat
+# III. Digitale Heimat
 
 ### 1. Möglichkeiten 
 StyleMate ist ein Mode-Chatbot, der in drei möglichen Szenarien integriert werden könnte:
@@ -107,3 +107,13 @@ Mit einer App wird StyleMate zum personalisierten Modebegleiter. Nutzer:innen er
 StyleMate bietet klare, kreative und inspirierende Modeberatung, abgestimmt auf individuelle Bedürfnisse. Mit seiner warmen und extravaganten Ansprache schafft er ein einzigartiges Erlebnis, bei dem sich Nutzer:innen wie eine gefeierte Persönlichkeit der Modewelt fühlen.
 
 StyleMate wurde geschaffen, um jedem Modefan ein stilvolles, motivierendes Erlebnis zu bieten, das den Nutzer in den Mittelpunkt rückt – wie ein exklusives Mode-Coaching. Mit der Entscheidung für eine eigenständige App verfolgt StyleMate das Ziel, eine individuelle und immersive Erfahrung zu schaffen, bei der Nutzer:innen jederzeit Inspiration und Hilfestellung finden können. Diese Lösung hebt sich durch Flexibilität, exklusive Funktionalität und die Möglichkeit, StyleMate zu einem unverzichtbaren Stilbegleiter im Alltag zu machen, von anderen Alternativen ab.
+
+# VI. Informatik Teil
+
+## Technische Fortschritt
+
+Bevor der Chatbot von Nutzern getestet wurde, war in Sprint 0 zunächst festgelegt, dass er ausschließlich auf Deutsch antworten kann. Diese Einschränkung wurde später geändert, um auch internationale Nutzer zu unterstützen, indem die Sprache Englisch hinzugefügt wurde. Dafür kam die Python-Bibliothek „langdetect“ zum Einsatz, um englische Sprache zu erkennen. Bei anderen Sprachen wird standardmäßig auf Deutsch geantwortet, da der Chatbot primär für deutschsprachige Nutzer entwickelt wurde. Gleichzeitig wurden die Nachhaltigkeits-Prompts überarbeitet.
+
+Nach dem Start des [Chatbots](https://huggingface.co/spaces/StyleMate/StyleMate) auf dem Server von Hugging Face wurden Nutzerfeedbacks gesammelt. Einige Rückmeldungen waren positiv, doch viele Nutzer berichteten, dass der Chatbot manchmal keine passenden Antworten gab, sich alte Konversationen nicht merken konnte und sich zu stark auf das Thema Nachhaltigkeit fokussierte. Das Problem mit den Nachhaltigkeits-Prompts lag darin, dass der Chatbot zunächst nach dem Inhalt der Garderobe fragte. Dieses Problem wurde gelöst, indem die Nachhaltigkeits-Prompts entfernt wurden. Zudem wurde der Chatbot so programmiert, dass er sich vollständig auf Nachhaltigkeit in der Mode konzentriert.
+
+Die Stimmung und der Ton des Chatbots wurden ebenfalls angepasst, um besser zum ursprünglichen Konzept zu passen. Ein weiteres Feedback zeigte, dass viele Nutzer nicht wussten, welche Funktionen der Chatbot bietet. Daher wurde die Begrüßungsnachricht überarbeitet, sodass der Chatbot nun klar erklären kann, welche Möglichkeiten er bietet.
