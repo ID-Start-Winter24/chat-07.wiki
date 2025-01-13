@@ -118,7 +118,7 @@ Nach dem Start des [Chatbots](https://huggingface.co/spaces/StyleMate/StyleMate)
 
 [Die Stimmung und der Ton](https://github.com/ID-Start-Winter24/chat-07/issues/16) des Chatbots wurden ebenfalls angepasst, um besser zum ursprünglichen Konzept zu passen. Ein weiteres Feedback zeigte, dass viele Nutzer nicht wussten, welche Funktionen der Chatbot bietet. Daher wurde die Begrüßungsnachricht überarbeitet, sodass der Chatbot nun klar erklären kann, welche Möglichkeiten er bietet.
 
-Ab Sprint 1 wurde begonnen, eine Upload-Funktion zu integrieren,  indem in einem separaten Branch daran gearbeitet wurde, um Nutzern die Möglichkeit zu bieten, Bilder aus ihrem lokalen Speicher hochzuladen. Da der UI-Teil dieses Uploads nicht ansprechend gestaltet war, wurde auf MultiModal von Gradio umgestellt, um den Upload-Button und den Senden-Button in der Eingabeleiste für Ästhetik zu integrieren. Allerdings konnte damit die Bildanalyse nicht funktional umgesetzt werden. Daher wurde auf die Vision-API von OpenAI umgestellt, um eine verbesserte Bildverarbeitung zu ermöglichen.
+Ab Sprint 1 wurde begonnen, eine [Upload-Funktion](https://github.com/ID-Start-Winter24/chat-07/issues/19) zu integrieren,  indem in einem separaten Branch daran gearbeitet wurde, um Nutzern die Möglichkeit zu bieten, Bilder aus ihrem lokalen Speicher hochzuladen. Da der UI-Teil dieses Uploads nicht ansprechend gestaltet war, wurde auf MultiModal von Gradio umgestellt, um den Upload-Button und den Senden-Button in der Eingabeleiste für Ästhetik zu integrieren. Allerdings konnte damit die Bildanalyse nicht funktional umgesetzt werden. Daher wurde auf die Vision-API von OpenAI umgestellt, um eine verbesserte Bildverarbeitung zu ermöglichen.
 
 ## Designverbesserungen
 
