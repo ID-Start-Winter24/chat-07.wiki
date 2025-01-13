@@ -11,43 +11,46 @@
 ### 1. Scenarios
 
 ### a) Test Scenario 1
-[STYLEMATE #Sprint2 (verschoben) 2.pdf](https://github.com/user-attachments/files/18397873/STYLEMATE.Sprint2.verschoben.2.pdf)
-
+![2](https://github.com/user-attachments/assets/1e9cf851-e16c-4344-a56e-023cd2d704f6)
 
 ### b) Test Scenario 2
-[STYLEMATE #Sprint2 (verschoben) 3.pdf](https://github.com/user-attachments/files/18397874/STYLEMATE.Sprint2.verschoben.3.pdf)
+![3](https://github.com/user-attachments/assets/8f6e8365-8209-4768-b2a0-f9e359d0a434)
 
 
 ### c) Test Scenario 3
 
-[STYLEMATE #Sprint2 (verschoben) 4.pdf](https://github.com/user-attachments/files/18397878/STYLEMATE.Sprint2.verschoben.4.pdf)
+![4](https://github.com/user-attachments/assets/023f0e84-397c-4e3f-9031-792c8e706ee7)
 
 ### d) Test Scenario 4
 
-[STYLEMATE #Sprint2 (verschoben).pdf](https://github.com/user-attachments/files/18397889/STYLEMATE.Sprint2.verschoben.pdf)
+![5](https://github.com/user-attachments/assets/c7157b13-1385-4e3e-a4b2-791acd6bd8cd)
+
+
 ### 2. Results
 
-[STYLEMATE #Sprint2 (verschoben) 2.pdf](https://github.com/user-attachments/files/18397901/STYLEMATE.Sprint2.verschoben.2.pdf)
+![6](https://github.com/user-attachments/assets/401ea315-2ac2-4e39-b4f5-bc090d764965)
+![7](https://github.com/user-attachments/assets/8ea30e26-0504-487f-a0d6-031485e58509)
+
 
 ## II. Look&Feel
 
-[STYLEMATE #Sprint2 (verschoben) 3.pdf](https://github.com/user-attachments/files/18397905/STYLEMATE.Sprint2.verschoben.3.pdf)
+![8](https://github.com/user-attachments/assets/84d9a686-3d2b-49ab-beef-1cfdf11161de)
 
 
 ## III. Digitale Heimat
 
 ### 1. Einbettung in eine Website im Stil eines Modemagazins 
 
-[STYLEMATE #Sprint2 (verschoben) 4.pdf](https://github.com/user-attachments/files/18397910/STYLEMATE.Sprint2.verschoben.4.pdf)
+![9](https://github.com/user-attachments/assets/85aab4f8-5839-43fc-9b4a-54c076fc8bea)
+
 
 
 ### 2. Eine eigenständige Website
-[STYLEMATE #Sprint2 (verschoben) 5.pdf](https://github.com/user-attachments/files/18397918/STYLEMATE.Sprint2.verschoben.5.pdf)
+![10](https://github.com/user-attachments/assets/d255658b-1bcf-44df-a604-4224f51d0bcb)
 
 
 
 ### 3. Eine eigenständige App 
 
-[STYLEMATE #Sprint2 (verschoben) 6.pdf](https://github.com/user-attachments/files/18397923/STYLEMATE.Sprint2.verschoben.6.pdf)
-
+![11](https://github.com/user-attachments/assets/ce561e25-582d-4714-ba0a-b409fd733047)
 
