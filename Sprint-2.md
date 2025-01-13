@@ -8,7 +8,11 @@ Mit StyleMate verfolgen wir das Ziel, Nutzer:innen ein besonderes, inspirierende
 
 ## I. Usability/Concept Testing
 
+Im Rahmen des Concept Testings wurden verschiedene Szenarien erstellt, um die Funktionalitäten und die Nutzererfahrung des Chatbots „StyleMate“ zu evaluieren.
+
 ### 1. Scenarios
+
+Die folgenden Szenarien geben einen Überblick darüber, wie der Chatbot bei unterschiedlichen Modeberatungen und persönlichen Anliegen der Nutzer unterstützend wirkt.
 
 ### a) Test Scenario 1
 ![2](https://github.com/user-attachments/assets/1e9cf851-e16c-4344-a56e-023cd2d704f6)
