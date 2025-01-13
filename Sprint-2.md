@@ -1,6 +1,7 @@
 ## 0. Einleitung 
 
-[STYLEMATE #Sprint2 (verschoben).pdf](https://github.com/user-attachments/files/18397869/STYLEMATE.Sprint2.verschoben.pdf)
+![1](https://github.com/user-attachments/assets/0c3560e4-6160-4094-97a3-0c6c46448bf0)
+
 
 
 
