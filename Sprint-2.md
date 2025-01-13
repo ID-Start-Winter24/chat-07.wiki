@@ -13,23 +13,56 @@ Mit StyleMate verfolgen wir das Ziel, Nutzer:innen ein besonderes, inspirierende
 ### a) Test Scenario 1
 ![2](https://github.com/user-attachments/assets/1e9cf851-e16c-4344-a56e-023cd2d704f6)
 
+Das erste Test-Szenario wurde von den Entwicklern des Chatbots „StyleMate“ erstellt, um zu testen, wie gut der Chatbot den Nutzern bei der Auswahl eines Outfits für eine bevorstehende Veranstaltung basierend auf deren vorhandener Garderobe und persönlichen Vorlieben hilft. Zu Beginn des Szenarios beginnen die Teilnehmer das Gespräch, indem sie um Hilfe für die Auswahl eines Outfits für ein bestimmtes Event bitten, zum Beispiel mit der Anfrage „Ich brauche Hilfe, ein Outfit für [Veranstaltungstyp] auszuwählen“. Anschließend geben sie Details zur Veranstaltung an, wie etwa „Es ist für ein formelles Abendessen“, und beschreiben die gewünschte Stimmung oder den Stil, den sie erreichen möchten, beispielsweise „Ich möchte elegant und zugänglich wirken“.
+
+Die Teilnehmer teilen dem Chatbot auch mit, welche Kleidungsstücke ihnen zur Verfügung stehen, zum Beispiel „Ich habe ein schwarzes Blazer, ein weißes Hemd und beige Hosen“. Daraufhin fragen sie nach weiterer Beratung, etwa, welche Schuhe zu ihrem Outfit passen würden oder welche Accessoires das Outfit ergänzen könnten. Wenn der erste Outfit-Vorschlag des Chatbots nicht den Vorstellungen der Nutzer entspricht, können sie nach einem alternativen Vorschlag fragen.
+
+Dieses Test-Szenario wurde entwickelt, um zu überprüfen, wie gut StyleMate personalisierte Outfit-Empfehlungen basierend auf den Vorlieben und der Garderobe der Nutzer generieren kann und wie interaktiv die Kommunikation mit dem Chatbot gestaltet wird.
+
 ### b) Test Scenario 2
 ![3](https://github.com/user-attachments/assets/8f6e8365-8209-4768-b2a0-f9e359d0a434)
+
+Das zweite Test-Szenario wurde von den Entwicklern des Chatbots „StyleMate“ erstellt, um zu testen, wie gut der Chatbot den Nutzern bei der Suche nach neuen Kleidungsstücken basierend auf ihrem persönlichen Stil und Modebewusstsein hilft. Zu Beginn des Szenarios äußern die Teilnehmer den Wunsch, neue Kleidung zu kaufen, zum Beispiel mit der Aussage: „Ich möchte neue Kleider kaufen“. Im nächsten Schritt geben die Benutzer mehrere Parameter an, nach denen sie suchen möchten, wie etwa „Ich brauche bequeme, aber dennoch stylische Outfits“ oder „Ich möchte meine Garderobe mit klassischen, aber modernen Teilen erweitern“.
+
+Der Chatbot reagiert dann mit passenden Vorschlägen und Empfehlungen. Daraufhin beurteilen die Teilnehmer die Antwort des Chatbots und entscheiden, ob diese den gewünschten Kriterien entspricht. Wenn die Vorschläge ihren Erwartungen entsprechen, können sie weitere Anfragen stellen. Andernfalls bewerten sie die Antwort als unzureichend und können um eine Anpassung bitten.
+
+Dieses Test-Szenario wurde entwickelt, um zu prüfen, wie gut StyleMate individuelle Vorlieben und Anforderungen an Mode und Stil in seine Empfehlungen integriert und wie genau die Antworten des Chatbots auf die Bedürfnisse der Nutzer abgestimmt sind.
 
 
 ### c) Test Scenario 3
 
 ![4](https://github.com/user-attachments/assets/023f0e84-397c-4e3f-9031-792c8e706ee7)
 
+Das dritte Test-Szenario wurde von den Entwicklern des Chatbots „StyleMate“ erstellt, um zu testen, wie gut der Chatbot den Nutzern bei der Bestimmung von Farben, die ihnen am besten stehen, sowie ihrer Körperform und den entsprechenden Größenberatungen hilft. Zu Beginn des Szenarios starten die Teilnehmer eine Styling-Beratung, indem sie eine Frage stellen wie „Welche Farbe steht mir am besten?“. Daraufhin gibt der Benutzer Informationen zur Farbberatung, wie etwa Hauttyp, Augenfarbe und Haarfarbe. Ein Beispiel könnte sein: „Ich habe einen warmen Hautton, braune Augen und dunkles Haar“.
+
+Im nächsten Schritt bittet der Benutzer den Chatbot, den Körpertyp zu analysieren, indem er Angaben zu seinen Körperproportionen macht. Zum Beispiel: „Meine Schultern sind breiter als meine Hüften“ oder „Ich habe einen ausgewogenen Ober- und Unterkörper, meine Taille ist … cm und mein Brustumfang ist … cm“. Nachdem der Chatbot die relevanten Informationen verarbeitet hat, fragt der Benutzer nach praktischen Ratschlägen, etwa: „Welche Farben passen zu formeller Kleidung?“ oder „Welche Stile sollte ich für meinen Körpertyp vermeiden?“
+
+Dieses Test-Szenario wurde entwickelt, um zu testen, wie gut StyleMate individuell angepasste Styling-Tipps in Bezug auf Farben, Körpertypen und passende Kleidungsstile gibt und wie präzise der Chatbot diese Empfehlungen basierend auf persönlichen Merkmalen der Nutzer liefert.
+
 ### d) Test Scenario 4
 
 ![5](https://github.com/user-attachments/assets/c7157b13-1385-4e3e-a4b2-791acd6bd8cd)
+
+Das vierte Test-Szenario wurde von den Entwicklern des Chatbots „StyleMate“ erstellt, um zu testen, wie gut der Chatbot den Nutzern hilft, ihre Unzufriedenheit mit ihrer Kleidung oder ihrem Aussehen zu adressieren. Zu Beginn des Szenarios äußern die Teilnehmer ihre Bedenken, indem sie das Gespräch mit einer Aussage wie „Ich habe das Gefühl, meine Kleidung steht mir nicht“ oder „Ich fühle mich in keinem Outfit schön“ starten.
+
+Im nächsten Schritt bittet der Teilnehmer StyleMate um Vorschläge zur Verbesserung des aktuellen Outfits und gibt Details zu den Kleidungsstücken an, die er trägt. Der Chatbot schlägt dann Anpassungen vor, wie zum Beispiel das Hinzufügen von Schichten, das Ändern von Farben oder das Einbeziehen von Accessoires, um das Outfit aufzuwerten. Die Teilnehmer bewerten daraufhin die Empfehlungen des Chatbots und geben Feedback, um sicherzustellen, dass die Vorschläge ihren Vorstellungen entsprechen. Sollte der erste Ratschlag nicht passen, können die Nutzer nach alternativen Empfehlungen fragen.
+
+Dieses Test-Szenario wurde entwickelt, um zu testen, wie gut StyleMate den Nutzern hilft, sich in ihrer Kleidung besser zu fühlen, indem der Chatbot maßgeschneiderte, praktische Tipps zur Verbesserung des Aussehens und der Passform gibt.
 
 
 ### 2. Results
 
 ![6](https://github.com/user-attachments/assets/401ea315-2ac2-4e39-b4f5-bc090d764965)
 ![7](https://github.com/user-attachments/assets/8ea30e26-0504-487f-a0d6-031485e58509)
+
+Die Testresultate zeigen, dass Nutzer in einer Zeitspanne von 1-8 Minuten erfolgreich die Aufgaben abschließen konnten, mit einer hohen Erfolgsrate von 4,11/5. Das Verhalten der Nutzer variiert, wobei einige wenig Interesse an Mode zeigen, während andere modeaffin sind und Vorlieben für nachhaltige Alternativen haben. Der Chatbot liefert präzise, individuelle Styling-Tipps zu Farben, Schnitten und Kombinationen, die genau auf die Bedürfnisse der Nutzer abgestimmt sind. Dabei zeigt der Chatbot Empathie, motiviert die Nutzer und liefert schnell praktische sowie kulturell abgestimmte Vorschläge.
+
+Die Qualität der Empfehlungen und die Zufriedenheit der Nutzer wurden als hoch eingestuft. Viele der vorgeschlagenen Kombinationen und Beschreibungen wurden als klar, hilfreich und sinnvoll begründet empfunden. Die Stärken des Chatbots liegen darin, dass er verständliche, nicht urteilende Beurteilungen gibt und präzise Unterstützung leistet, die den Nutzern sehr geholfen hat. Ein Verbesserungspotenzial besteht in der Einführung eines Foto-Features, da einige Nutzer dieses als zusätzlichen Mehrwert wünschen, obwohl der Fokus auf Nachhaltigkeit und praktischen Ratschlägen bereits geschätzt wird.
+
+
+
+
+
 
 
 ## II. Look&Feel
