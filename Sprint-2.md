@@ -1,5 +1,7 @@
 # 0. Einleitung 
 
+[STYLEMATE #Sprint2 PDF.pdf](https://github.com/user-attachments/files/18409568/STYLEMATE.Sprint2.PDF.pdf)
+
 ![1](https://github.com/user-attachments/assets/0c3560e4-6160-4094-97a3-0c6c46448bf0)
 
 Mit StyleMate verfolgen wir das Ziel, Nutzer:innen ein besonderes, inspirierendes und neugierig machendes Erlebnis zu bieten. Die Unterhaltung mit StyleMate soll sich wie ein angenehmes, persönliches Interview anfühlen, bei dem der Nutzer im Rampenlicht steht, gehört und geschätzt wird, während er zugleich inspirierende Ratschläge erhält. Unser Rebranding hebt StyleMate auf ein neues Level, indem wir ein authentisches Gefühl eines hochwertigen Modemagazins schaffen. So wird StyleMate zur perfekten Symbiose aus Stilberatung und inspirierendem Fashion-Erlebnis.
