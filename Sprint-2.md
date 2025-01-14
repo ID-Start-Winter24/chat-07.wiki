@@ -81,7 +81,7 @@ StyleMate orientiert sich in Design und Stil an den Interviews renommierter Mode
 # III. Digitale Heimat
 
 ### 1. Möglichkeiten 
-StyleMate ist ein Mode-Chatbot, der in drei möglichen Szenarien integriert werden könnte:
+StyleMate ist ein Mode-Chatbot, der in [drei möglichen Szenarien](https://github.com/ID-Start-Winter24/chat-07/issues/15) integriert werden könnte:
 
 ### a) Einbettung in eine Website im Stil eines Modemagazins 
 
