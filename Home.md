@@ -1,1 +1,1 @@
-Welcome to the chat-07 wiki!
+# Welcome to StyleMate!
