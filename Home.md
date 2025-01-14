@@ -11,3 +11,5 @@
 ### ✨ Individuell! Der StyleMate soll nicht nur sagen können, welche Hose zu welcher Brille passt. Er soll sagen können, was zu DIR passt.
 
 ### 🙌 Ein echter Mate! Der StyleMate gibt nicht nur Ratschläge. Er gibt Zuversicht. Stärkende Worte und vor Allem *gute Vibes*.
+
+### ❗️Frei verfügbar! Er ist betriebsbereit und ganz einfach aufzurufen. Klicke einfach auf den Link https://huggingface.co/spaces/ohlunlacassi/StyleMate, und los gehts!
