@@ -6,8 +6,8 @@
 
 ## Seien es Tipps, welche Brands sich durch Nachhaltigkeit auszeichnen, welche Jacke zu welchem Schal passt oder ob einfach Rot zu deinem Hautton passt, StyleMate ist auf Alles gefasst! Aber das ist nicht alles. Weitere Funktionen sind:
 
-### -Bilderkennung! Schicke dem StyleMate ein Bild von deinem Pullover, deiner Jeans oder einem Hut. Der StyleMate kann dir sagen, was dazu passt.
+### 📷 Bilderkennung! Schicke dem StyleMate ein Bild von deinem Pullover, deiner Jeans oder einem Hut. Der StyleMate kann dir sagen, was dazu passt.
 
-### -Individuell! Der StyleMate soll nicht nur sagen können, welche Hose zu welcher Brille passt. Er soll sagen können, was zu DIR passt.
+### ✨ Individuell! Der StyleMate soll nicht nur sagen können, welche Hose zu welcher Brille passt. Er soll sagen können, was zu DIR passt.
 
-### -Ein echter Mate! Der StyleMate gibt nicht nur Ratschläge. Er gibt Zuversicht. Stärkende Worte und vor Allem *gute Vibes*.
+### 🙌 Ein echter Mate! Der StyleMate gibt nicht nur Ratschläge. Er gibt Zuversicht. Stärkende Worte und vor Allem *gute Vibes*.
