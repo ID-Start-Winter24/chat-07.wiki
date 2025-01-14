@@ -83,14 +83,13 @@ StyleMate ist ein Mode-Chatbot, der in drei möglichen Szenarien integriert werd
 
 ### a) Einbettung in eine Website im Stil eines Modemagazins 
 
-![9](https://github.com/user-attachments/assets/85aab4f8-5839-43fc-9b4a-54c076fc8bea)
+![9 (1)](https://github.com/user-attachments/assets/9c29e62d-926c-4c79-b989-3c555c5610d3)
 
 StyleMate fügt sich nahtlos in eine inspirierende und visuell ansprechende Umgebung ein. Nutzer:innen profitieren von der bekannten Plattform und erhalten direkte Modeberatung.
 
-
-
 ### b) Eine eigenständige Website
-![10](https://github.com/user-attachments/assets/d255658b-1bcf-44df-a604-4224f51d0bcb)
+
+![10 (1)](https://github.com/user-attachments/assets/bc2c8469-8faa-44d1-bfee-96963f9224cc)
 
 Eine eigene Plattform ermöglicht es, StyleMate individuell zu präsentieren, erweiterte Funktionen anzubieten und eine Community rund um den Mode-Chatbot aufzubauen.
 
@@ -98,7 +97,7 @@ Eine eigene Plattform ermöglicht es, StyleMate individuell zu präsentieren, er
 
 ### c) Eine eigenständige App 
 
-![11](https://github.com/user-attachments/assets/ce561e25-582d-4714-ba0a-b409fd733047)
+![11 (1)](https://github.com/user-attachments/assets/580e55c5-f8a8-4e49-b610-0a5c9e089328)
 
 Mit einer App wird StyleMate zum personalisierten Modebegleiter. Nutzer:innen erhalten maßgeschneiderte Outfits, direkte Tipps zur Kleiderwahl und profitieren von innovativen Features wie AR-basierter Outfitprüfung, Stilarchiven oder Benachrichtigungen über neue Trends.
 
