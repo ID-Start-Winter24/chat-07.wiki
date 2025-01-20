@@ -13,3 +13,5 @@
 ### 🙌 Ein echter Mate! Der StyleMate gibt nicht nur Ratschläge. Er gibt Zuversicht. Stärkende Worte und vor Allem *gute Vibes*.
 
 ### ❗️Frei verfügbar! Er ist betriebsbereit und ganz einfach aufzurufen. Klicke einfach auf den Link https://stylemate-stylemate.hf.space/, und los gehts!
+
+### Zur [Präsentation](https://www.figma.com/slides/pUEAJYqEWBQlJtJgXhKR8l/StyleMate---Pr%C3%A4sentation?node-id=13-2&t=WXdxyYUmID8l3Pxk-1)
