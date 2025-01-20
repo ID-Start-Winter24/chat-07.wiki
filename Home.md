@@ -14,4 +14,4 @@
 
 ### ❗️Frei verfügbar! Er ist betriebsbereit und ganz einfach aufzurufen. Klicke einfach auf den Link https://stylemate-stylemate.hf.space/, und los gehts!
 
-### Zur [Präsentation](https://www.figma.com/slides/pUEAJYqEWBQlJtJgXhKR8l/StyleMate---Pr%C3%A4sentation?node-id=13-2&t=WXdxyYUmID8l3Pxk-1)
+### Zur [Präsentation](https://github.com/ID-Start-Winter24/chat-07/blob/main/presentation/StyleMate%20-%20Pr%C3%A4sentation.pdf)
